@@ -31,7 +31,7 @@ O projeto simula um ambiente onde o dispositivo aguarda uma conexão segura por 
 ## 🚀 Como Executar o Projeto
 
 ### Pré-requisitos
-*   Placa ESP32 (DevKit v1 ou similar).
+*   Placa ESP32 .
 *   Arduino IDE ou VS Code com a extensão PlatformIO instalada.
 *   3x LEDs e 3x Resistores (sugerido 220Ω ou 330Ω).
 
